@@ -98,6 +98,14 @@ paginate = 5
       logoHomeLink = "/"
 
     [languages.en.menu]
+      # Submenus is available since v2.1.0
+      # [[languages.en.menu.main]]
+      #   identifier = "submenuParent"
+      #   name = "Submenu"
+      # [[languages.en.menu.main]]
+      #   parent = "submenuParent"
+      #   identifier = "anItem"
+      #   name = "AnItem"
       [[languages.en.menu.main]]
         identifier = "about"
         name = "About"
