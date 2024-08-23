@@ -66,6 +66,9 @@ paginate = 5
   # text = "Check it out on GitHub"
   # url = "https://github.com/mirus-ua/hugo-theme-re-terminal"
 
+  # Availiable since v2.2.0
+  # show cover caption not only on the post page
+  coverCaptionOutsidePost = false
 
 
 [params.twitter]
