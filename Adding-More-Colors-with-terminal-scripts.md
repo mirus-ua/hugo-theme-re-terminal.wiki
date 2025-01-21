@@ -1,4 +1,3 @@
-# Adding More Colors with scripts
 Credit [@Jiogo18](https://github.com/mirus-ua/hugo-theme-re-terminal/issues/35)
 
 ## Bash Script
